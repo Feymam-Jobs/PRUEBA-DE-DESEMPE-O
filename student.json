@@ -1,0 +1,18 @@
+ {
+       "students" : [
+            {
+                  "id" : 57,
+                  "name" : "felipe",
+                  "ageStudent" : 22,
+                  "programStudent" : "Fisic",
+                  "status" : "activo"
+            },
+            {
+                  "id" : 35,
+                  "name" : "Juan Andres",
+                  "ageStudent" : 20,
+                  "programStudent" : "Ingenieria",
+                  "status" : "inactivo"
+            }
+       ]
+    }
